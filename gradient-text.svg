@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="90">
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="700" height="90"
+     viewBox="0 0 700 90">
+
   <defs>
-    <linearGradient id="pinkfade">
+    <linearGradient id="fade" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#A64D79"/>
       <stop offset="50%" stop-color="#D9A8BC"/>
       <stop offset="100%" stop-color="#FFFFFF"/>
@@ -10,20 +14,20 @@
       <rect x="0" y="0" width="0" height="90">
         <animate
           attributeName="width"
-          from="0" to="700"
-          dur="3s"
-          repeatCount="indefinite"/>
+          values="0;20;40;60;80;100;120;140;160;180;200;220;240;260;280;300;320;340;360;380;400;420;440;460;480;500;520;540;560;580;600;620;640;660;680;700;700;0"
+          keyTimes="0;0.027;0.054;0.081;0.108;0.135;0.162;0.189;0.216;0.243;0.270;0.297;0.324;0.351;0.378;0.405;0.432;0.459;0.486;0.513;0.540;0.567;0.594;0.621;0.648;0.675;0.702;0.729;0.756;0.783;0.810;0.837;0.864;0.891;0.918;0.945;0.97;1"
+          dur="6s"
+          repeatCount="indefinite"
+          calcMode="discrete"/>
       </rect>
     </clipPath>
   </defs>
 
-  <text x="350" y="60"
+  <text x="50%" y="50%"
         text-anchor="middle"
-        font-family="Courier New"
-        font-size="40"
-        font-weight="bold"
-        fill="url(#pinkfade)"
-        clip-path="url(#reveal)">
-    Born to be beheaded.
-  </text>
+        dominant-baseline="middle"
+        font-family="cursive"
+        font-size="38"
+        fill="url(#fade)"
+        clip-path="url(#reveal)">Born to be beheaded.</text>
 </svg>
