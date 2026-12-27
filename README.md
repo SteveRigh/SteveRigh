@@ -1,14 +1,14 @@
 
-<img src="https://files.catbox.moe/4q5fj7.png"/>
+<img src="https://files.catbox.moe/c341ub.png"/>
 
 
 
 
-<img width="1000" height="400" alt="Clegan" src="https://pictureurl.com/api/storage/file?key=u%2Fanon%2Fc638bebc-7aec-4f59-bb7d-5d4ee0d10bb3-10914.gif"/>
+<img width="1000" height="1000" alt="Clegan" src="https://files.catbox.moe/x5i9fm.png"/>
 
 
 
-<img src="https://files.catbox.moe/c1qdzv.png"/>
+<img src="https://files.catbox.moe/0hh86a.png"/>
 
 
 
