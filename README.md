@@ -3,7 +3,8 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=40&duration=3000&pause=1000&color=A64D79&center=true&vCenter=true&width=700&lines=Born+to+be+beheaded." />
+  <img src="./gradient-text.svg" width="700">
+</p>
   
 </p>
 <img width="1000" height="1000" alt="Clegan" src="https://files.catbox.moe/x5i9fm.png"/>
