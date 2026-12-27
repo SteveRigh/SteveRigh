@@ -9,7 +9,9 @@
 </p>
 <img width="1000" height="1000" alt="Clegan" src="https://files.catbox.moe/x5i9fm.png"/>
 
-
+<p align="center">
+  <img src="./about.svg">
+</p>
 
 <img src="https://files.catbox.moe/0hh86a.png"/>
 
